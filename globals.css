@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #FAF6EF;
+  color: #2B2622;
+}
+
+::selection { background: #B08D57; color: #FAF6EF; }
+
+.label-eyebrow {
+  @apply font-label uppercase tracking-widest2 text-xs text-gold;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 px-7 py-3 bg-charcoal text-ivory font-label uppercase tracking-widest2 text-xs hover:bg-gold transition-colors duration-300;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 px-7 py-3 border border-charcoal text-charcoal font-label uppercase tracking-widest2 text-xs hover:border-gold hover:text-gold transition-colors duration-300;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

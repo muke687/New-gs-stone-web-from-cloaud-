@@ -1,0 +1,7 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="500" fill="#E8DFD0"/>
+  <path d="M0 100 Q100 80 200 120 T400 100" stroke="#B08D57" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 200 Q150 170 300 210 T400 190" stroke="#B08D57" stroke-width="0.8" fill="none" opacity="0.3"/>
+  <path d="M50 0 Q70 150 60 300 T80 500" stroke="#D4B98C" stroke-width="1.2" fill="none" opacity="0.35"/>
+  <text x="200" y="260" font-family="serif" font-size="14" fill="#5C5347" text-anchor="middle" opacity="0.6">Product Image</text>
+</svg>

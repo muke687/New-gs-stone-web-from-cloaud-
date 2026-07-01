@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Admin — GS Stone Crafts", robots: { index: false, follow: false } };
+
+export default function AdminRootLayout({ children }: { children: React.ReactNode }) {
+  return <div className="min-h-screen bg-[#111] text-white">{children}</div>;
+}
